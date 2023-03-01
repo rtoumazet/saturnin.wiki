@@ -1,0 +1,2 @@
+I used to maintain a huge list of references to [C++ Core Guideline](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md), and to a lesser extent to [Google C++ Style guide](https://google.github.io/styleguide/cppguide.html), but was cumbersome.
+Now that Saturnin is open sourced, it can benefit freely from tools like [SonarCloud](https://sonarcloud.io), and the [SonarLint extension](https://www.sonarsource.com/products/sonarlint/) for Visual Studio 2022 which is way easier to use.
